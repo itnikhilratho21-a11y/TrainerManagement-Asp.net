@@ -1,0 +1,48 @@
+﻿<%@ Master Language="C#" AutoEventWireup="true"
+    CodeBehind="Site.Master.cs"
+    Inherits="TrainerManagement.SiteMaster" %>
+
+<!DOCTYPE html>
+<html>
+<head runat="server">
+    <title>My site</title>
+    <link href="Content/bootstrap.min.css" rel="stylesheet" />
+</head>
+
+<body>
+<form runat="server">
+
+<div class="container">
+
+    <ul>
+        <li>
+            <asp:HyperLink runat="server" NavigateUrl="~/Home.aspx">
+                Home
+            </asp:HyperLink>
+        </li>
+
+        <li>
+            <asp:HyperLink runat="server" NavigateUrl="~/Trainer.aspx">
+                Trainer
+            </asp:HyperLink>
+        </li>
+
+        <li>
+            <asp:HyperLink runat="server" NavigateUrl="~/Student.aspx">
+                Student
+            </asp:HyperLink>
+        </li>
+    </ul>
+
+    <asp:ContentPlaceHolder ID="MainContent" runat="server">
+    </asp:ContentPlaceHolder>
+
+</div>
+    <div> NikskyTech @2026</div>
+    <div>
+        <script src="Scripts/bootstrap.bundle.min.js"></script>
+    </div>
+
+</form>
+</body>
+</html>
